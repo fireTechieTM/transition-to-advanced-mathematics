@@ -1,0 +1,82 @@
+\documentclass[12pt]{article}
+
+\usepackage{graphicx}
+\usepackage{amsthm}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem*{theorem*}{Theorem}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\theoremstyle{remark}
+\newtheorem*{example}{Example}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\title{Notes on A Transition to Advanced Mathematics: Logic and Proofs}
+\author{Jaden Feuer}
+
+\begin{document}
+\maketitle
+
+\section{Propositions and Connectives (1.1)}
+
+\subsection{Definitions}
+\begin{definition}[Proposition]
+A proposition is a sentence that has exactly one truth value assigned to it.
+\end{definition}
+
+\begin{definition}[DeMorgan's Laws]
+\begin{align*}
+\sim \! (P \, \land \, Q) 
+&\iff \
+\sim \!P \ \lor  \, \!\sim Q    \\
+\sim \! (P \, \lor \, Q) 
+&\iff \
+\sim \!P \ \land  \, \!\sim Q
+\end{align*}
+\end{definition}
+
+\subsection{Ideation}
+All propositions' truth values can be determined by their subjects, and
+the relationships between those subjects.
+
+\begin{example}
+In the proposition "Ella lives in NYC," "Ella" and "NYC" are subjects. The
+relationship between the subjects is that one of them "lives in" the other.
+Therefore, the truth value of this statement is determined by whether
+subject "Ella" has the relationship of living in subject "NYC."
+\end{example}
+
+Sometimes, a subject of a proposition can be the proposition itself, which 
+can cause paradoxes.
+
+\begin{example}
+The sentence "This sentence is true" has itself as a subject. Furthermore,
+it refers to itself, creating a relationship to itself.
+\end{example}
+
+This is typically problematic because in our evaluation of the truth value
+of this type of proposition, we must refer to the proposition itself every 
+time we attempt to determine it, to which there is no end and therefore
+no determination of truth value. In some cases, a self-referential sentence
+will change its own meaning, if we permit it to.
+
+\begin{example}
+The sentence "This sentence is false" implies that it is actually true, because
+of the order of subject evaluation and relationship checking. \\
+f we attempt to invert the truth value of the sentence before it has a truth value,
+we have no means of determining any answer. \\
+If we assign the only reasonable starting truth value to the sentence, false, then 
+we can follow the relationship identified by the sentence, which says that it's value
+is false. Therefore, we apply this relationship to the original sentence value, inverting
+false to true. \\
+Now we have the statement, "This is true," which will not change it's truth value.
+\end{example}
+
+
+
+
+\end{document}
