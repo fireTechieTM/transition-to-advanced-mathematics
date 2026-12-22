@@ -1,0 +1,81 @@
+\documentclass[11pt]{article}
+
+\usepackage{amsthm}
+\usepackage{graphicx}
+\usepackage{amsfonts}
+
+\theoremstyle{remark}
+\newtheorem{explanation}{Explanation}
+\theoremstyle{remark}
+\newtheorem*{exercise}{Exercise}
+
+\title{A Transition to Advanced Mathematics: Logic and Proofs Exercises}
+
+\begin{document}
+\maketitle
+
+\section{Propositions and Connectives}
+
+\subsection{A Paradoxical Proposition}
+\begin{exercise}
+There are more than three false statements in this book
+and this statement is false.
+\end{exercise}
+
+\begin{explanation}
+Let proposition $P$ be \textit{there are more than three false statements
+in this book}, and let $Q$ be \textit{this statement is false}. Thus, 
+the proposition above may be written as $P \, \land \, Q$.
+This is a paradoxical statement because depending on the truth value
+of $P$, $Q$ may be changed to determine the truth value of the entire
+proposition, changing $Q$, and so forth.
+\end{explanation}
+
+\subsection{A Predictable Truth Table}
+
+\begin{exercise}
+Below is a truth table for the propositional form 
+$(P \, \land \, Q) \, \lor \, (P \, \land R)$.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|c|c|}
+\hline
+$P$ & $Q$ & $R$ & $(P \, \land \, Q) \, \lor \, (P \, \land \, R)$ \\
+\hline
+F & F & F & F \\ \hline
+F & F & T & F \\ \hline
+F & T & F & F \\ \hline
+F & T & T & F \\ \hline
+T & F & F & F \\ \hline
+T & F & T & T \\ \hline
+T & T & F & T \\ \hline
+T & T & T & T \\
+\hline
+\end{tabular}
+\end{table}
+\end{exercise}
+
+\begin{explanation}
+Let $A \iff P \, \land \, Q$ and $B \iff P \, \land \, R$. 
+Therefore, $A \, \lor \, B \iff (P \, \land \, Q) \, \lor \, (P \, \land \, R)$.
+This means a minimum of one of either $A$ or $B$ must be true
+for the entire proposition to be true.
+If $P$ is false, then neither $A$ nor $B$ are true.
+Where $P$ is true and at least one of $Q$ and $R$ are true,
+the entire proposition is true, because only then may at least one of
+$A$ and $B$ be true.
+\end{explanation}
+
+\subsection{The Illusion of Effect in Logic}
+\begin{exercise}
+The propositional form $\sim (A \, \land \, B) \ \lor \, \sim (A \, \lor \, B)$
+is equivalent to the form $\sim (A \, \land \, B)$. 
+\end{exercise}
+
+\begin{explanation}
+This is interesting because the smaller propositional form is part of the larger 
+one, yet they are logically equivalent to each other.
+\end{explanation}
+
+\end{document}
