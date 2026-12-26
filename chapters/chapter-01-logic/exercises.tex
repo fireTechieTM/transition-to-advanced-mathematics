@@ -1,11 +1,14 @@
 \documentclass[11pt]{article}
 
 \usepackage{amsthm}
+\usepackage{amsmath}
 \usepackage{graphicx}
 \usepackage{amsfonts}
 
 \theoremstyle{remark}
-\newtheorem{explanation}{Explanation}
+\newtheorem*{remark}{Remark}
+\theoremstyle{remark}
+\newtheorem*{explanation}{Explanation}
 \theoremstyle{remark}
 \newtheorem*{exercise}{Exercise}
 
@@ -73,9 +76,108 @@ The propositional form $\sim (A \, \land \, B) \ \lor \, \sim (A \, \lor \, B)$
 is equivalent to the form $\sim (A \, \land \, B)$. 
 \end{exercise}
 
-\begin{explanation}
+\begin{remark}
 This is interesting because the smaller propositional form is part of the larger 
 one, yet they are logically equivalent to each other.
+\end{remark}
+
+\section{Conditionals and Biconditionals}
+\subsection{Deducing Conditional Sentence Truth Values}
+\begin{exercise}
+For what values of propositions $P$ and $Q$ is the conditional sentence 
+$\sim \! P \implies (Q \iff P)$ false?
+\end{exercise}
+
+\begin{explanation}
+By the truth table of the implication connective we know that $\sim \! P$ must be
+true and $Q \iff P$ must be false for the proposition to be false.
+Because $(\sim \! P \iff \text{F}) \iff (P \iff \text{T})$, then the right side
+of the proposition must be equivalent to $Q \iff \text{T}$ and F if the whole thing is to be false.
+Therefore, $Q$ must be F.
 \end{explanation}
+
+\subsection{Is It a Tautology, Contradiction, or Neither?}
+\begin{exercise}
+Is $[(P \implies Q) \implies P] \implies P$ a tautology, contradiction, or neither?
+\end{exercise}
+
+\begin{explanation}
+Where $P$ is false this statement must be true.
+If $P$ is true then $[(\text{T} \implies Q) \implies \text{T}]$ can be true or false
+depending on $Q$, which means the statement as a whole is neither, it can be true or false.
+\end{explanation}
+
+\subsection{Inverse Truth Table}
+% \begin{table}
+\begin{center}
+The truth table for the inverse and converse of the conditional sentence. 
+They are logically equivalent.
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+P & Q & $P \implies Q$ & $Q \implies P$ & $\sim \! P \implies \sim \! Q$ \\
+\hline
+F & F & T & T & T \\
+\hline
+F & T & T & F & F \\
+\hline
+T & F & F & T & T \\
+\hline
+T & T & T & T &T \\
+\hline
+\end{tabular}
+\end{center}
+% \end{table}
+
+
+\section{Quantified Statements}
+\subsection{Translating an Existentially Qualified Statement}
+\begin{exercise}
+What would have to be true about a universe of discourse for
+$(\exists x)(x \text{ is odd} \implies x > 8)$ to be true?
+\end{exercise}
+
+\begin{explanation}
+There would have to be at least one value of $x$ in the universe of discourse
+that caused the quantified statement to be true. The quantified statement
+is false if and only if $x$ is both odd and less than or equal to 8. Therefore,
+so long as the universe of discourse contains contains at least one value
+of $x$ that is not both odd and less than or equal to 8, the statement is true.
+\end{explanation}
+
+\subsection{Is it True?}
+\begin{exercise}
+Which of the statements (if either)
+\begin{equation}
+(\forall x)(\exists y)(x + y = 0)
+\end{equation}
+\begin{equation}
+(\forall x)[x>0 \implies (\exists y)(y<0 \, \land \, xy>0)]
+\end{equation}
+are true? The universe of discourse for each is $\mathbb{R}$.
+\end{exercise}
+
+\begin{explanation}
+Equation one states that for every value of $x$ there is at least one value of
+$y$ that causes its statement $x + y = 0$ to be true. 
+This proposition is true because every real number can be added to it to make it zero,
+because real numbers may be negative or positive, and any positive number added to 
+its negative equivalent is zero.
+\end{explanation}
+
+\begin{explanation}
+Equation two states that for all values of $x$, every possible value of $x$ must
+result in the universally qualified statement being true. 
+The statement $x>0 \implies (\exists y)(y<0 \, \land \, xy>0)$ is true where $x$
+is both not greater than zero and where there is a value of $y$ that is less
+than zero and multiplies with $x$ to make a value greater than zero.
+Therefore, there must be no case in which $x > 0$ and there is some value of $y$ where
+$(y<0 \, \land \, xy>0)$ is false, for this statement to be true. However, if 
+$x$ is positive and $y$ is negative, then their product is negative, meaning
+this statement is false.
+\end{explanation}
+
+
+
+
 
 \end{document}
