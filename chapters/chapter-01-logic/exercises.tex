@@ -2,6 +2,7 @@
 
 \usepackage{amsthm}
 \usepackage{amsmath}
+\usepackage{amssymb}
 \usepackage{graphicx}
 \usepackage{amsfonts}
 
@@ -11,6 +12,8 @@
 \newtheorem*{explanation}{Explanation}
 \theoremstyle{remark}
 \newtheorem*{exercise}{Exercise}
+\theoremstyle{definition}
+\newtheorem{case}{Case}
 
 \title{A Transition to Advanced Mathematics: Logic and Proofs Exercises}
 
@@ -176,8 +179,52 @@ $x$ is positive and $y$ is negative, then their product is negative, meaning
 this statement is false.
 \end{explanation}
 
+\section{Basic Proof Methods I}
+\subsection{Form of a Direct Proof}
+\begin{exercise}
+If $\mathbf{A}$ and $\mathbf{B}$ are invertible matrices, then the product
+$\mathbf{AB}$ is invertible. Outline a direct proof of the theorem and a 
+direct proof of the converse of the theorem.
+\end{exercise}
 
+\begin{explanation}
+Assume $\mathbf{A}$ and $\mathbf{B}$ are invertible matrices. $\cdots$ 
+Therefore, $\mathbf{AB}$ is invertible. \\
+Assume $\mathbf{AB}$ is an invertible matrix. $\cdots$ 
+Thus, $\mathbf{A}$ and $\mathbf{B}$ are invertible. Therefore, if 
+$\mathbf{AB}$ is invertible, then $\mathbf{A}$ and $\mathbf{B}$ must be invertible.
+\end{explanation}
 
+\subsection{An Odd plus Even Proof}
+\begin{exercise}
+Let $x$ and $y$ be integers. Prove that if $x$ is even and $y$ is odd, then
+$x + y$ is odd.
+\end{exercise}
 
+\begin{proof}
+Let $x$ and $y$ be integers, and let $x$ be even and $y$ odd. By the algebraic
+definition of parity, $x = 2j$ for some integer $j$, and $y = 2k + 1$ for some
+integer $k$. Therefore, $x + y = 2j + 2k + 1 = 2(j + k) + 1 = 2l + 1$ for
+integer $l$ that equals $j + k$. Because $l$ is an integer, by the algebraic
+definition of parity then $x + y$ must be odd.
+\end{proof}
+
+\subsection{An Absolute Value Proof by Cases}
+\begin{explanation}
+Let $a, b \in \mathbb{R}$. Prove that $|a + b| \leq |a| + |b|$.
+\end{explanation}
+
+\begin{proof}
+\begin{case}[$a, b \geq 0$]
+Then $|a| = a$, $|b| = b$, which implies that $|a| + |b| = a + b$. 
+Because $|a| = a$, $|b| = b$ implies that both $a$ and $b$ are positive, $|a + b| = a + b$.
+Thus, $|a + b| = |a| + |b| = a + b$. Therefore, $|a + b| \leq |a| + |b|.$
+\end{case}
+
+\begin{case}[$a < 0 \,\lor b\, < 0$]
+By the rules of absolute value, $|x| \geq x$. 
+Therefore, $|a| \geq a \,\land\, |b| \geq b$. Thus, $|a| + |b| \geq |a + b|$. 
+\end{case}
+\end{proof}
 
 \end{document}
