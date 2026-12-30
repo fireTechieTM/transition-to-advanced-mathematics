@@ -211,6 +211,44 @@ in which that happens, we will be told that the value is false.
 \end{remark}
 
 
+\section{Basic Proof Methods I (1.4)}
+\subsection{Definitions}
+\begin{definition}[Theorem]
+A statement that describes a pattern or relationship between two quantities or structures.
+\end{definition}
+
+\begin{definition}[Axiom / Postulate] 
+Foundational statements assumed to be true. Hence them, all theorems.
+\end{definition}
+
+\begin{definition}[Modus Ponens Rule]
+The most fundamental logical reasoning tool. It states that whenever proposition
+$P$ has been proven to be true and the implication $P \implies Q$ has been shown
+to be true in a proof, you may state $Q$ as fact. Essentially, if $P$ and if
+$P$, $Q$, then $Q$. Formally, this is shown by the tautological statement
+$P \land [P \implies Q] \implies Q$.
+\end{definition}
+
+\begin{table}[h]
+\caption{Some fundamental tools for proof writing.}
+\centering
+\begin{tabular}{|c|}
+\hline
+State an axiom, an assumption, or a previously proved result.\\
+\hline
+State a sentence whose symbolic translation is a tautology \\
+(ex. $x$ is a real number, so you could write $x > 0 \,\lor\, x \leq 0$)\\
+(tautology rule). \\
+\hline
+Use a definition to state an equivalent to a statement earlier in the proof\\
+(replacement rule). \\
+\hline
+After statements $P$ and $P \implies Q$ appear in a proof, state $Q$\\
+(modus ponens rule).\\
+\hline
+\end{tabular}
+\end{table}
+
 
 \end{document}
 
