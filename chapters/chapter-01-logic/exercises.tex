@@ -227,4 +227,48 @@ Therefore, $|a| \geq a \,\land\, |b| \geq b$. Thus, $|a| + |b| \geq |a + b|$.
 \end{case}
 \end{proof}
 
+\section{Basic Proof Methods II}
+\subsection{Parity Proof}
+\begin{exercise}
+Proof that if $x$ is an even integer, then $x + 1$ is an odd integer.
+\end{exercise}
+
+\begin{proof}
+Let $x + 1$ be an even integer. Then $x + 1 = 2j$ for some integer $j$.
+Thus, $x = 2j - 1 = 2(j - 1) + 1$. Since $j - 1$ is an integer, $x$ must
+be odd. By contraposition, if $x$ is even, $x + 1$ is odd.
+\end{proof}
+
+\subsection{Natural Number, Contradiction Proof}
+\begin{exercise}
+Let $n \in \mathbb{N}$. Prove that $\frac{n}{n + 1} > \frac{n}{n + 2}$.
+\end{exercise}
+
+\begin{proof}
+Suppose $n \in \mathbb{N}$ and $\frac{n}{n + 1} \leq \frac{n}{n + 2}$.
+Then $n(n + 2) \leq n(n + 1)$, which implies that $n + 2 \leq n + 1$.
+This is not true. Hence $\frac{n}{n + 1} \leq \frac{n}{n + 2}$ is a contradiction.
+Therefore, $\frac{n}{n + 1} > \frac{n}{n + 2}$.
+\end{proof}
+
+\subsection{Square Root, Irrationality Proof}
+\begin{exercise}
+Prove that $\sqrt{5} \notin \mathbb{Q}$.
+\end{exercise}
+
+\begin{proof}
+Assume $\sqrt{5}$ is rational. Then $\sqrt{5} = \frac{a}{b}$ for some coprime
+integers $a$ and $b$.
+It follows that $5 = \frac{a^2}{b^2}$ and $5b^2 = a^2$. Thus, $a^2$ is a multiple
+of $5$.
+Because $5$ is prime and $a$ is an integer, $a$ must be a multiple of $5$ as well.
+Therefore, $a = 5k$ for some natural number $k$. This implies that
+$25k^2 = 5b^2$. It follows that $5k^2 = b^2$. By the deduction of the divisibility
+of $a$ by $5$, $b$ must be divisible by $5$.
+Thus, both $a$ and $b$ are divisible by $5$, contradicting the notion that
+they are coprime to eachother. 
+Hence $\sqrt{5} \in \mathbb{Q}$ is a contradiction.
+Therefore, $\sqrt{5} \notin \mathbb{Q}$.
+\end{proof}
+
 \end{document}
